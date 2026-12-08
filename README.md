@@ -33,4 +33,4 @@ Python · Terraform · AWS · Azure · GCP
 
 ---
 
-Built by [Nichita Bradu](https://nichitabradu.github.io) · [LinkedIn](https://linkedin.com/in/nichitabradu)
+Built by Cleave Team
